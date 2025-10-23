@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mel Joias em Prata</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background-color: #fff;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #d4af37;
+    }
+
+    header .logo h1 {
+      font-size: 2em;
+      color: #d4af37;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-size: 1.1em;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover { color: #d4af37; }
+
+    .banner {
+      width: 100%;
+      height: 90vh;
+      background: url('https://cdn.sistemawbuy.com.br/arquivos/972a5a69ad37bd1866955fafde431d5c/blogitens/img-2202-6783ff6e1135a1.jpeg') center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .banner::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(255,255,255,0.2));
+      animation: brilho 5s infinite linear;
+    }
+
+    @keyframes brilho {
+      0% { transform: translateX(-100%); }
+      50% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    .banner h2 {
+      position: relative;
+      color: #d4af37;
+      font-size: 2.5em;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+      z-index: 2;
+      text-align: center;
+      max-width: 90%;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #fff;
+      border-top: 2px solid #d4af37;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo"><h1>Mel Joias em Prata</h1></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="joias.html">Joias</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="banner">
+    <h2>Elegância em cada detalhe — Mel Joias em Prata</h2>
+  </section>
+
+  <footer>
+    <p>© 2025 Mel Joias em Prata. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>

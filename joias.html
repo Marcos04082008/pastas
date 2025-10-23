@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joias - Mel Joias em Prata</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body { 
+      font-family: 'Poppins', sans-serif; 
+      background-color: #f4f4f4; 
+      color: #333; 
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header { 
+      background-color: #fff; 
+      padding: 20px; 
+      text-align: center; 
+      border-bottom: 2px solid #d4af37; 
+    }
+
+    header h1 { color: #d4af37; }
+
+    nav ul { 
+      list-style: none; 
+      display: flex; 
+      justify-content: center; 
+      gap: 20px; 
+      margin-top: 10px; 
+    }
+
+    nav a { 
+      text-decoration: none; 
+      color: #333; 
+      font-size: 1.1em; 
+      transition: color .3s; 
+    }
+
+    nav a:hover { color: #d4af37; }
+
+    .joias { 
+      flex: 1;
+      padding: 50px 20px; 
+      text-align: center; 
+    }
+
+    .joias h2 { 
+      color: #d4af37; 
+      font-size: 2.2em; 
+      margin-bottom: 30px; 
+    }
+
+    .gallery { 
+      display: flex; 
+      flex-wrap: wrap; 
+      justify-content: center; 
+      gap: 30px; 
+    }
+
+    .joia-item { 
+      background: #fff; 
+      width: 230px; 
+      border-radius: 10px; 
+      box-shadow: 0 0 10px rgba(0,0,0,0.1); 
+      overflow: hidden; 
+      transition: transform .3s; 
+    }
+
+    .joia-item:hover { transform: scale(1.05); }
+
+    .joia-item a { 
+      text-decoration: none; 
+      color: inherit; 
+      display: block;
+    }
+
+    .joia-item img { width: 100%; height: auto; }
+    .joia-item p { padding: 10px; font-weight: bold; color: #555; }
+
+    footer { 
+      text-align: center; 
+      padding: 20px; 
+      background: #fff; 
+      border-top: 2px solid #d4af37; 
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mel Joias em Prata</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="joias.html">Joias</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="joias">
+    <h2>Confira Nossas Joias</h2>
+    <div class="gallery">
+      <div class="joia-item">
+        <a href="anel-prata.html">
+          <img src="https://images.unsplash.com/photo-1600180758890-6e6e5d6b5e7f" alt="Anel de prata"/>
+          <p>Anel em Prata 925 - R$ 350,00</p>
+        </a>
+      </div>
+
+      <div class="joia-item">
+        <a href="colar-coracao.html">
+          <img src="https://images.unsplash.com/photo-1575300806933-3e4c02d8d28f" alt="Colar de prata"/>
+          <p>Colar com Pingente de Coração - R$ 420,00</p>
+        </a>
+      </div>
+
+      <div class="joia-item">
+        <a href="brinco-argola.html">
+          <img src="https://images.unsplash.com/photo-1611605698323-b1e99bdf4f59" alt="Brinco de argola em prata"/>
+          <p>Brincos de Argola em Prata - R$ 280,00</p>
+        </a>
+      </div>
+
+      <div class="joia-item">
+        <a href="pulseira-fina.html">
+          <img src="https://images.unsplash.com/photo-1611605698623-b97b67c1b9e1" alt="Pulseira fina em prata"/>
+          <p>Pulseira Fina em Prata - R$ 310,00</p>
+        </a>
+      </div>
+
+      <!-- Aqui substituímos por imagens de sites reais -->
+      <div class="joia-item">
+        <a href="colar-prata-cadeia.html">
+          <img src="https://tappers.com/products/silver-large-box-chain" alt="Colar prata cadeia box chain"/>
+          <p>Colar Cadeia Box Chain em Prata - R$ 410,00</p>
+        </a>
+      </div>
+
+      <div class="joia-item">
+        <a href="pingente-arvore-da-vida.html">
+          <img src="https://images.unsplash.com/photo-1589739906085-9a2f2f5c3f9b" alt="Pingente Árvore da Vida prata"/>
+          <p>Pingente Árvore da Vida em Prata - R$ 330,00</p>
+        </a>
+      </div>
+
+      <div class="joia-item">
+        <a href="colar-estrela-norte.html">
+          <img src="https://images.unsplash.com/photo-1620912189868-6e5c8e8a3a93" alt="Colar Estrela do Norte prata"/>
+          <p>Colar Estrela do Norte em Prata - R$ 360,00</p>
+        </a>
+      </div>
+
+      <div class="joia-item">
+        <a href="brinco-estrela.html">
+          <img src="https://images.unsplash.com/photo-1611262588010-6dbcb0eea3fa" alt="Brinco estrela prata"/>
+          <p>Brincos de Estrela em Prata 925 - R$ 260,00</p>
+        </a>
+      </div>
+
+      <!-- Continue com o restante dos itens conforme padrão -->
+      <div class="joia-item">
+        <a href="anel-duplo.html">
+          <img src="https://images.unsplash.com/photo-1604004213497-6d2df2c47f7b" alt="Anel duplo entrelaçado prata"/>
+          <p>Anel Duplo Entrelacado - R$ 390,00</p>
+        </a>
+      </div>
+
+      <div class="joia-item">
+        <a href="colarf-flor-pera.html">
+          <img src="https://images.unsplash.com/photo-1625242382003-0c6c9855c6b4" alt="Colar flor de prata com pérola"/>
+          <p>Colar Flor de Prata com Pérola - R$ 420,00</p>
+        </a>
+      </div>
+
+      <div class="joia-item">
+        <a href="tornozeleira.html">
+          <img src="https://images.unsplash.com/photo-1599641577823-3d5b6e6e5b30" alt="Tornozeleira prata com pingente"/>
+          <p>Tornozeleira em Prata com Pingente - R$ 270,00</p>
+        </a>
+      </div>
+
+      <div class="joia-item">
+        <a href="pingente-lua.html">
+          <img src="https://images.unsplash.com/photo-1617033224854-1d7a63a39ecf" alt="Pingente lua prata"/>
+          <p>Pingente de Lua em Prata - R$ 230,00</p>
+        </a>
+      </div>
+
+      <div class="joia-item">
+        <a href="pulseira-grossa.html">
+          <img src="https://images.unsplash.com/photo-1616401788579-f4c9f6d1c23c" alt="Pulseira grossa prata"/>
+          <p>Pulseira Grossa em Prata 925 - R$ 460,00</p>
+        </a>
+      </div>
+
+      <div class="joia-item">
+        <a href="conjunto-colar-brincos.html">
+          <img src="https://images.unsplash.com/photo-1571908599440-bb3b54a56e60" alt="Conjunto colar e brincos prata"/>
+          <p>Conjunto Colar + Brincos em Prata - R$ 580,00</p>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Mel Joias em Prata. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
